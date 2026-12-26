@@ -1,0 +1,388 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.PDF.Activities</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.PDF.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="964.6666666666666,3968.6666666666665" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence DisplayName="搜索并下载财务报告" sap:VirtualizedContainerService.HintSize="586,3580" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="新标签页 - 夸克" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="552,3488" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" ScopeGuid="3ba0d639-09e5-416f-89fc-0cbeacb17492" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="执行" sap:VirtualizedContainerService.HintSize="518,3194" sap2010:WorkflowViewState.IdRef="Sequence_6">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="输入信息 ''editable text 搜资料、提问题、找…''" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,292.6666666666667" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="SameAsCard" ScopeIdentifier="3ba0d639-09e5-416f-89fc-0cbeacb17492" Text="巨潮资讯网" Version="V5">
+                <uix:NTypeInto.Target>
+                  <uix:TargetAnchorable CVScreenId="707ed9cf-6004-4be8-8e0a-bd8be5fcd025" CvTextArea="696, 575, 87, 27" CvTextArgument="¿O9T," CvType="Text" DesignTimeRectangle="605, 570, 1053, 40" DesignTimeScaleFactor="1.5" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='新标签页' role='document' /&gt;&lt;ctrl name='搜资料、提问题、找答案 深度搜索 深度研究 搜索历史 清空 巨潮资讯网 易烊千玺简介 汉得公司简介 搜索发现 写一封给同桌的道歉*' role='grouping' /&gt;&lt;ctrl name='搜资料、提问题、找答案' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='新标签页' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='搜资料、提问题、找答案 深度搜索 深度研究 搜索历史 清空 巨潮资讯网 易烊千玺简介 汉得公司简介 搜索发现 写一封给同桌的道歉*' role='grouping' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='搜资料、提问题、找答案' role='editable text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="412daff0-a466-47e2-9622-5ad3951efd2d" InformativeScreenshot="db614e9cde32d18199a24674a5d17223.png" ScopeSelectorArgument="&lt;wnd app='quark.exe' cls='Chrome_WidgetWin_1' title='新标签页 - 夸克' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NTypeInto.Target>
+                <uix:NTypeInto.VerifyOptions>
+                  <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionTypeIntoOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                  </uix:VerifyExecutionTypeIntoOptions>
+                </uix:NTypeInto.VerifyOptions>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </uix:NTypeInto>
+              <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="键盘快捷方式" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,253.33333333333334" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" InteractionMode="SameAsCard" ScopeIdentifier="3ba0d639-09e5-416f-89fc-0cbeacb17492" Shortcuts="[d(hk)][k(enter)][u(hk)]" Version="V5">
+                <uix:NKeyboardShortcuts.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NKeyboardShortcuts.VerifyOptions>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+              </uix:NKeyboardShortcuts>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="单击 ''巨潮资讯网''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="3ba0d639-09e5-416f-89fc-0cbeacb17492" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable DesignTimeRectangle="443, 575, 151, 34" DesignTimeScaleFactor="1.5" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='巨潮资讯网 - 夸克AI' role='document' /&gt;&lt;ctrl name='巨潮资讯网 官网' role='link' /&gt;&lt;ctrl role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='巨潮资讯网 - 夸克AI' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='巨潮资讯网 官网' role='link' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl role='editable text' automationid='' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="79f09c4f-980b-4924-8c07-09ed9f72ead3" InformativeScreenshot="9b4d8c0ded501482c7884813850f05c2.png" ScopeSelectorArgument="&lt;wnd app='quark.exe' cls='Chrome_WidgetWin_1' title='巨潮资讯网 - 夸克AI - 夸克' /&gt;" SearchSteps="Selector" Version="V6">
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+                <uix:NClick.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NClick.VerifyOptions>
+              </uix:NClick>
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DisplayName="输入信息 ''editable text 代码/简称/拼音/…''" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,292.6666666666667" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="3ba0d639-09e5-416f-89fc-0cbeacb17492" Text="平安银行2025年半年度财务报告" Version="V5">
+                <uix:NTypeInto.Target>
+                  <uix:TargetAnchorable CVScreenId="80faf5b2-b975-4456-8e60-953a01ca54f4" CvElementArea="1553, 217, 378, 51" CvType="InputBox" DesignTimeRectangle="1554, 219, 375, 48" DesignTimeScaleFactor="1.5" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' /&gt;&lt;ctrl name='代码/简称/拼音/关键字/数据' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='代码/简称/拼音/关键字/数据' role='editable text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="08c5fd7c-c079-42d9-b11d-3879475184ab" InformativeScreenshot="45475727af6cc58f2f5deaf69496a3cc.png" ScopeSelectorArgument="&lt;wnd app='quark.exe' cls='Chrome_WidgetWin_1' title='巨潮资讯网 - 夸克' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NTypeInto.Target>
+                <uix:NTypeInto.VerifyOptions>
+                  <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionTypeIntoOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                  </uix:VerifyExecutionTypeIntoOptions>
+                </uix:NTypeInto.VerifyOptions>
+              </uix:NTypeInto>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="单击 ''按钮''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="3ba0d639-09e5-416f-89fc-0cbeacb17492" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable CVScreenId="80faf5b2-b975-4456-8e60-953a01ca54f4" CvElementArea="1553, 217, 378, 51" CvType="InputBox" DesignTimeRectangle="1888, 219, 26, 50" DesignTimeScaleFactor="1.5" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' /&gt;&lt;ctrl name='' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='' /&gt;" Guid="f21bb1ca-4988-4b74-baaf-e53ea390e3b8" InformativeScreenshot="559ba1e4424bfe9025508ac541b86ab2.png" ScopeSelectorArgument="&lt;wnd app='quark.exe' cls='Chrome_WidgetWin_1' title='巨潮资讯网 - 夸克' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target CVScreenId="80faf5b2-b975-4456-8e60-953a01ca54f4" CvElementArea="1553, 217, 378, 51" CvType="InputBox" DesignTimeRectangle="1554, 219, 375, 48" ElementType="InputBox" FullSelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' /&gt;&lt;ctrl name='代码/简称/拼音/关键字/数据' role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='代码/简称/拼音/关键字/数据' role='editable text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="a310a50e-e58a-4ccb-a7fb-8de6403feaf7" SearchSteps="Selector, CV" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+                <uix:NClick.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NClick.VerifyOptions>
+              </uix:NClick>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="单击 ''平安银行：''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="484,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="3ba0d639-09e5-416f-89fc-0cbeacb17492" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable DesignTimeRectangle="405, 1105, 71, 27" DesignTimeScaleFactor="1.5" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' /&gt;&lt;ctrl idx='2' role='row' /&gt;&lt;ctrl name='平安银行： 2025年半年度财务报告' role='cell' /&gt;&lt;ctrl name='平安银行： 2025年半年度财务报告' role='link' /&gt;&lt;ctrl role='editable text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl role='row' /&gt;&lt;ctrl name='平安银行： 2025年半年度财务报告' role='cell' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='平安银行： 2025年半年度财务报告' role='link' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl role='editable text' automationid='' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="e48f78e7-4a47-42de-a511-81067d7f7fc8" InformativeScreenshot="2ab69bf3c910d7cbff106b32546d1cf7.png" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='quark.exe' cls='Chrome_WidgetWin_1' title='巨潮资讯网 - 夸克' /&gt;" SearchSteps="FuzzySelector" Version="V6">
+                    <uix:TargetAnchorable.Anchors>
+                      <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                        <uix:Target DesignTimeRectangle="294, 1106, 105, 28" ElementType="Text" FullSelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' /&gt;&lt;ctrl idx='2' role='row' /&gt;&lt;ctrl name='平安银行： 2025年半年度财务报告' role='cell' /&gt;&lt;ctrl name='平安银行： 2025年半年度财务报告' role='link' /&gt;&lt;ctrl name='平安银行：' role='text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl role='row' /&gt;&lt;ctrl name='平安银行： 2025年半年度财务报告' role='cell' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='平安银行： 2025年半年度财务报告' role='link' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='平安银行：' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='平安银行：' /&gt;" Guid="cdb9e3d2-5153-4ab3-8366-88568ebe3b20" SearchSteps="FuzzySelector" />
+                      </scg:List>
+                    </uix:TargetAnchorable.Anchors>
+                    <uix:TargetAnchorable.PointOffset>
+                      <uix:PointOffset />
+                    </uix:TargetAnchorable.PointOffset>
+                  </uix:TargetAnchorable>
+                </uix:NClick.Target>
+                <uix:NClick.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NClick.VerifyOptions>
+              </uix:NClick>
+              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="使用应用程序: 新标签页 - 夸克" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,396.6666666666667" sap2010:WorkflowViewState.IdRef="NApplicationCard_5" IsDisplayNameAuto="True" ScopeGuid="94d25658-3dd1-4aae-91c2-40a15bc13a9d" Version="V2">
+                <uix:NApplicationCard.Body>
+                  <ActivityAction x:TypeArguments="x:Object">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="执行" sap:VirtualizedContainerService.HintSize="450,93.33333333333333" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </Sequence>
+                  </ActivityAction>
+                </uix:NApplicationCard.Body>
+                <uix:NApplicationCard.TargetApp>
+                  <uix:TargetApp Area="-11, -11, 2262, 1350" ContentHash="Rrv0iuXOC0GV52V3Vpsflw" FilePath="C:\Users\HP\AppData\Local\Programs\Quark\quark.exe" IconBase64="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" InformativeScreenshot="6563d48651e5ab60f9e091bf34893573.png" Reference="OhsAh6KzMkSnbW0I6GBw6g/MCRA11CPKE6CtlMc8isUTg" Selector="&lt;wnd app='quark.exe' cls='Chrome_WidgetWin_1' title='新标签页 - 夸克' /&gt;" Version="V2" />
+                </uix:NApplicationCard.TargetApp>
+              </uix:NApplicationCard>
+              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="使用应用程序: 新标签页 - 夸克" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,818" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" IsDisplayNameAuto="True" ScopeGuid="ca0e3838-0145-4267-849c-6fd914823b84" Version="V2">
+                <uix:NApplicationCard.Body>
+                  <ActivityAction x:TypeArguments="x:Object">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="执行" sap:VirtualizedContainerService.HintSize="450,514.6666666666666" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <uix:NClick ActivateBefore="True" ClickType="Double" DisplayName="双击 '' 公告下载''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,229.33333333333334" sap2010:WorkflowViewState.IdRef="NClick_13" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ca0e3838-0145-4267-849c-6fd914823b84" Version="V5">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable CVScreenId="3b7e1207-a84b-4222-8fe2-37eb8c9ca3f7" CvElementArea="1811, 316, 157, 54" CvTextArea="1867, 335, 75, 21" CvTextArgument="NST4R" CvType="Button" DesignTimeRectangle="1815, 320, 151, 48" DesignTimeScaleFactor="1.5" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' /&gt;&lt;ctrl name=' 公告下载' role='push button' /&gt;" FuzzySelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name=' 公告下载' role='push button' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text=' 公告下载' /&gt;" Guid="9a3a3105-3d40-424c-82a2-64c31a3031ff" InformativeScreenshot="8b4a3366326d7223bd9f8cdb5e09b230.png" ScopeSelectorArgument="&lt;wnd app='quark.exe' cls='Chrome_WidgetWin_1' title='巨潮资讯网 - 夸克' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                <uix:Target CVScreenId="3b7e1207-a84b-4222-8fe2-37eb8c9ca3f7" CvElementArea="1811, 316, 157, 54" CvType="Button" DesignTimeRectangle="1839, 332, 25, 24" ElementType="Text" FullSelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' /&gt;&lt;ctrl name=' 公告下载' role='push button' /&gt;&lt;ctrl name='' role='text' /&gt;" FuzzySelectorArgument="&lt;ctrl name='巨潮资讯网' role='document' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name=' 公告下载' role='push button' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='' role='text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:text='' /&gt;" Guid="1dfac901-01ac-4d34-8205-ff2707c1530d" SearchSteps="FuzzySelector, CV" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                            <uix:TargetAnchorable.PointOffset>
+                              <uix:PointOffset />
+                            </uix:TargetAnchorable.PointOffset>
+                          </uix:TargetAnchorable>
+                        </uix:NClick.Target>
+                        <uix:NClick.VerifyOptions>
+                          <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                            <uix:VerifyExecutionOptions.Retry>
+                              <InArgument x:TypeArguments="x:Boolean" />
+                            </uix:VerifyExecutionOptions.Retry>
+                            <uix:VerifyExecutionOptions.Timeout>
+                              <InArgument x:TypeArguments="x:Double" />
+                            </uix:VerifyExecutionOptions.Timeout>
+                          </uix:VerifyExecutionOptions>
+                        </uix:NClick.VerifyOptions>
+                      </uix:NClick>
+                      <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="单击 ''保存(&amp;S)''" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,222.66666666666666" sap2010:WorkflowViewState.IdRef="NClick_12" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="ca0e3838-0145-4267-849c-6fd914823b84" Version="V5">
+                        <uix:NClick.Target>
+                          <uix:TargetAnchorable CVScreenId="35b23c71-a2ac-40cf-9c7c-39bcfde9cb4b" CvElementArea="799, 643, 134, 41" CvTextArea="835, 652, 60, 22" CvTextArgument="{}{RF(S)" CvType="Button" DesignTimeRectangle="801, 644, 132, 39" DesignTimeScaleFactor="1.5" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlid='1' title='保存(&amp;amp;S)' /&gt;" FuzzySelectorArgument="&lt;wnd ctrlid='1' title='保存(&amp;amp;S)' matching:ctrlid='fuzzy' fuzzylevel:ctrlid='0.0' matching:title='fuzzy' fuzzylevel:title='0.0' check:text='保存(&amp;amp;S)' /&gt;" Guid="44341253-53e7-43d4-ba83-cac3a3d4ceee" InformativeScreenshot="3eb12ea2e77e16eeb8ffeb73777a3359.png" ScopeSelectorArgument="&lt;wnd app='quark.exe' cls='#32770' title='另存为' /&gt;" SearchSteps="Selector, CV" Version="V6">
+                            <uix:TargetAnchorable.PointOffset>
+                              <uix:PointOffset />
+                            </uix:TargetAnchorable.PointOffset>
+                          </uix:TargetAnchorable>
+                        </uix:NClick.Target>
+                        <uix:NClick.VerifyOptions>
+                          <uix:VerifyExecutionOptions DisplayName="{x:Null}" Mode="Appears">
+                            <uix:VerifyExecutionOptions.Retry>
+                              <InArgument x:TypeArguments="x:Boolean" />
+                            </uix:VerifyExecutionOptions.Retry>
+                            <uix:VerifyExecutionOptions.Timeout>
+                              <InArgument x:TypeArguments="x:Double" />
+                            </uix:VerifyExecutionOptions.Timeout>
+                          </uix:VerifyExecutionOptions>
+                        </uix:NClick.VerifyOptions>
+                      </uix:NClick>
+                    </Sequence>
+                  </ActivityAction>
+                </uix:NApplicationCard.Body>
+                <uix:NApplicationCard.TargetApp>
+                  <uix:TargetApp Area="-11, -11, 2262, 1350" ContentHash="Rrv0iuXOC0GV52V3Vpsflw" FilePath="C:\Users\HP\AppData\Local\Programs\Quark\quark.exe" IconBase64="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" InformativeScreenshot="6563d48651e5ab60f9e091bf34893573.png" Reference="OhsAh6KzMkSnbW0I6GBw6g/MCRA11CPKE6CtlMc8isUTg" Selector="&lt;wnd app='quark.exe' cls='Chrome_WidgetWin_1' title='新标签页 - 夸克' /&gt;" Version="V2" />
+                </uix:NApplicationCard.TargetApp>
+              </uix:NApplicationCard>
+              <uix:NApplicationCard AttachMode="ByInstance" DisplayName="使用应用程序: 新标签页 - 夸克" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="484,390" sap2010:WorkflowViewState.IdRef="NApplicationCard_6" IsDisplayNameAuto="True" ScopeGuid="54ee2aaa-0a14-4cd7-8d9c-e41b9f9f9443" Version="V2">
+                <uix:NApplicationCard.Body>
+                  <ActivityAction x:TypeArguments="x:Object">
+                    <ActivityAction.Argument>
+                      <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                    </ActivityAction.Argument>
+                    <Sequence DisplayName="执行" sap:VirtualizedContainerService.HintSize="450,93.33333333333333" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </Sequence>
+                  </ActivityAction>
+                </uix:NApplicationCard.Body>
+                <uix:NApplicationCard.TargetApp>
+                  <uix:TargetApp Area="-11, -11, 2262, 1350" ContentHash="Rrv0iuXOC0GV52V3Vpsflw" FilePath="C:\Users\HP\AppData\Local\Programs\Quark\quark.exe" IconBase64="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" InformativeScreenshot="6563d48651e5ab60f9e091bf34893573.png" Reference="OhsAh6KzMkSnbW0I6GBw6g/MCRA11CPKE6CtlMc8isUTg" Selector="&lt;wnd app='quark.exe' cls='Chrome_WidgetWin_1' title='新标签页 - 夸克' /&gt;" Version="V2" />
+                </uix:NApplicationCard.TargetApp>
+              </uix:NApplicationCard>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-11, -11, 2262, 1350" ContentHash="Rrv0iuXOC0GV52V3Vpsflw" FilePath="C:\Users\HP\AppData\Local\Programs\Quark\quark.exe" IconBase64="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" InformativeScreenshot="6563d48651e5ab60f9e091bf34893573.png" Reference="OhsAh6KzMkSnbW0I6GBw6g/MCRA11CPKE6CtlMc8isUTg" Selector="&lt;wnd app='quark.exe' cls='Chrome_WidgetWin_1' title='新标签页 - 夸克' /&gt;" Version="V2" />
+        </uix:NApplicationCard.TargetApp>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </uix:NApplicationCard>
+    </Sequence>
+    <Sequence DisplayName="读取财务报告转化为文本" sap:VirtualizedContainerService.HintSize="586,366" sap2010:WorkflowViewState.IdRef="Sequence_4">
+      <Sequence.Variables>
+        <Variable x:TypeArguments="x:String" Name="读取PDF文件" />
+      </Sequence.Variables>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:ReadPDFText PreserveFormatting="{x:Null}" DisplayName="读取 PDF 文本" FileName="1224558634.pdf" sap:VirtualizedContainerService.HintSize="416,116" sap2010:WorkflowViewState.IdRef="ReadPDFText_1" Range="All" Text="[读取PDF文件]" />
+      <ui:WriteTextFile File="{x:Null}" Output="{x:Null}" DisplayName="写入文本文件" FileName="平安银行2025年半年度财务报告.docx" sap:VirtualizedContainerService.HintSize="416,167.33333333333334" sap2010:WorkflowViewState.IdRef="WriteTextFile_1" Text="[读取PDF文件]" />
+    </Sequence>
+  </Sequence>
+</Activity>
