@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>何兴 · 财务数字化作品集</title>
+<style>
+:root{--navy:#162b52;--navy2:#1f3864;--blue:#2e6ca8;--ink:#222a36;--muted:#637084;--line:#e2e8f0;--bg:#f4f7fb;--card:#fff;--light:#eef4fb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:50;background:rgba(22,43,82,.96);backdrop-filter:blur(8px);box-shadow:0 2px 16px rgba(16,32,64,.12)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{color:#fff;font-weight:700;font-size:16px;letter-spacing:.4px;display:flex;align-items:center;gap:10px}
+.brand i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#5bb3ff;box-shadow:0 0 12px #5bb3ff}
+.navlinks{display:flex;gap:26px;align-items:center}
+.navlinks a{color:#cbd8eb;font-size:13.5px;transition:color .2s}
+.navlinks a:hover{color:#fff}
+.navbtn{background:#3b82d6;color:#fff!important;padding:7px 16px;border-radius:7px;font-weight:600;transition:background .2s}
+.navbtn:hover{background:#4e94e2}
+.hero{background:linear-gradient(125deg,#122444 0%,#1f3864 52%,#2b5d96 100%);color:#fff;padding:76px 0 86px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,#000,transparent)}
+.hero::after{content:"";position:absolute;right:-140px;top:-140px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(91,179,255,.24),transparent 70%)}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);padding:5px 14px;border-radius:20px;font-size:12.5px;letter-spacing:1px;color:#dbe8f8;margin-bottom:20px}
+h1{font-size:clamp(30px,5vw,48px);font-weight:700;letter-spacing:1px;line-height:1.25}
+.hero p.sub{color:#c3d5ec;font-size:15.5px;margin-top:16px;max-width:720px}
+.hero .cta{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:8px;font-size:14px;font-weight:600;transition:transform .15s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:#fff;color:var(--navy2)}
+.btn-ghost{border:1px solid rgba(255,255,255,.4);color:#fff;background:rgba(255,255,255,.07)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:16px 20px}
+.stat b{display:block;font-size:26px;color:#fff;line-height:1.2}
+.stat span{font-size:12.5px;color:#b9cce4}
+section{padding:62px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head h2{font-size:25px;color:var(--navy2);font-weight:700;display:flex;align-items:center;gap:12px}
+.sec-head h2::before{content:"";width:4px;height:24px;background:var(--blue);border-radius:2px}
+.sec-head .hint{font-size:13px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px;box-shadow:0 4px 18px rgba(22,43,82,.04);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(22,43,82,.1)}
+.num{font-size:12px;font-weight:700;color:var(--blue);letter-spacing:2px;margin-bottom:8px}
+.card h3{font-size:17px;color:var(--navy2);line-height:1.4;margin-bottom:12px}
+.card p{font-size:13.5px;color:var(--muted);margin-bottom:16px}
+.card ul{list-style:none;font-size:13px;color:var(--ink);flex:1}
+.card li{padding:5px 0 5px 16px;position:relative;border-top:1px dashed #edf1f7}
+.card li:first-child{border-top:none}
+.card li::before{content:"";position:absolute;left:0;top:13px;width:5px;height:5px;border-radius:50%;background:var(--blue)}
+.card .meta{margin-top:18px;padding-top:14px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;font-size:12.5px;color:var(--muted)}
+.card .meta a{color:var(--blue);font-weight:600}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 4px 18px rgba(22,43,82,.04)}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 20px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.search{border:1px solid var(--line);border-radius:8px;padding:8px 13px;font-size:13.5px;width:280px;max-width:100%;outline:none;font-family:inherit}
+.search:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(46,108,168,.12)}
+.toolbar .count{font-size:12.5px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{background:var(--navy2);color:#fff;text-align:left;padding:12px 18px;font-weight:600;font-size:13px}
+td{padding:12px 18px;border-bottom:1px solid #edf1f7;vertical-align:middle}
+tbody tr:hover{background:#f7faff}
+tbody tr:last-child td{border-bottom:none}
+.idx{font-weight:700;color:var(--blue);width:64px}
+.rname{font-weight:600;color:var(--navy2)}
+.files-inline{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.files-inline a{font-size:11.5px;color:var(--blue);background:var(--light);padding:2px 8px;border-radius:5px;font-family:Consolas,monospace}
+.files-inline a:hover{background:#dceaf8}
+.tagdir{display:inline-block;font-size:11px;color:var(--muted);background:#f0f3f8;padding:2px 8px;border-radius:5px;margin-left:8px}
+.folder{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:12px;overflow:hidden}
+.folder summary{padding:14px 18px;cursor:pointer;font-weight:600;color:var(--navy2);font-size:14px;display:flex;align-items:center;justify-content:space-between;list-style:none;background:#fbfcfe}
+.folder summary::-webkit-details-marker{display:none}
+.folder summary::before{content:"▸";color:var(--blue);margin-right:10px;transition:transform .2s}
+.folder[open] summary::before{transform:rotate(90deg)}
+.folder .fmeta{font-size:12px;color:var(--muted);font-weight:400;margin-left:auto}
+.file-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 18px 9px 40px;border-top:1px solid #f0f3f8;font-size:13px}
+.file-row:hover{background:#f7faff}
+.file-row .path{color:var(--ink);word-break:break-all}
+.file-row .path em{font-style:normal;color:var(--muted);font-size:12px}
+.file-row .right{display:flex;align-items:center;gap:14px;flex:none}
+.file-row .size{color:var(--muted);font-size:12px}
+.file-row a.dl{color:var(--blue);font-weight:600;font-size:12.5px}
+.file-row a.dl:hover{text-decoration:underline}
+.note{background:#eef4fb;border-left:3px solid var(--blue);padding:14px 18px;border-radius:0 8px 8px 0;font-size:13px;color:#42546d;margin-top:18px}
+footer{background:var(--navy);color:#a9bed8;text-align:center;padding:28px 0;font-size:12.5px}
+footer b{color:#fff}
+.empty{padding:28px;text-align:center;color:var(--muted);font-size:13.5px}
+@media(max-width:860px){.cards{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.navlinks a:not(.navbtn){display:none}.hero{padding:54px 0 60px}}
+@media(max-width:560px){.stats{grid-template-columns:1fr 1fr}.search{width:100%}td,th{padding:10px 12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#top"><i></i>何兴 · 财务数字化作品集</a>
+  <nav class="navlinks">
+    <a href="#projects">项目板块</a><a href="#robots">自动化机器人</a><a href="#files">文件目录</a>
+    <a class="navbtn" href="作品集说明.docx" download>下载说明文档</a>
+  </nav>
+</div></header>
+<div class="hero" id="top"><div class="wrap">
+  <span class="tag">会计信息化专业 · 作品集</span>
+  <h1>财务数字化作品集</h1>
+  <p class="sub">PowerBuilder + SQL 账务系统开发、业财融合进销存系统、UiPath 财务自动化机器人。所有项目源码、数据库、SQL 脚本与开发文档均可在线查看与下载。</p>
+  <div class="cta">
+    <a class="btn btn-primary" href="%E4%BD%95%E5%85%B4%E8%B4%A2%E5%8A%A1%E6%95%B0%E5%AD%97%E5%8C%96%E4%BD%9C%E5%93%81%E9%9B%86.zip" download>⬇ 打包下载全部作品</a>
+    <a class="btn btn-ghost" href="#files">浏览全部文件 →</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>3</b><span>核心项目板块</span></div>
+    <div class="stat"><b>10</b><span>UiPath 财务机器人</span></div>
+    <div class="stat"><b>51</b><span>可下载文件</span></div>
+    <div class="stat"><b>17.8 MB</b><span>作品总容量</span></div>
+  </div>
+</div></div>
+
+<section id="projects"><div class="wrap">
+  <div class="sec-head"><h2>核心项目板块</h2><span class="hint">每个板块均附完整源码与运行说明</span></div>
+  <div class="cards">
+    <div class="card">
+      <div class="num">PROJECT 01</div>
+      <h3>财务数据分析与处理系统</h3>
+      <p>面向企业账务数据管理与分析场景，将会计准则中的科目与账簿结构转化为数据库模型并落地为可用系统。</p>
+      <ul>
+        <li><b>功能</b>：凭证、科目、账簿结构化存储与初始化导入；按科目/期间查询；多维度汇总统计与科目余额输出</li>
+        <li><b>技术</b>：PowerBuilder 10 数据窗口 + 嵌入式 SQL（SQL Anywhere）</li>
+        <li><b>交付</b>：PB 工程、可直接挂载的 .db 数据库、建表与初始化脚本、系统设计与开发文档</li>
+      </ul>
+      <div class="meta"><span>打开：finance_analysis.pbw</span><a href="#files">查看文件 →</a></div>
+    </div>
+    <div class="card">
+      <div class="num">PROJECT 02</div>
+      <h3>业财融合进销存系统</h3>
+      <p>覆盖采购、销售、库存与退货逆向流程的业财一体化系统，含完整业务存储过程与视图层。</p>
+      <ul>
+        <li><b>范围</b>：采购入库、销售出库、退库与库存流转的业务单据及核算联动</li>
+        <li><b>技术</b>：PowerBuilder 10 + SQL（建表、存储过程、初始化数据、视图 4 类脚本）</li>
+        <li><b>交付</b>：PB 工作区与工程入口、1.87 MB 存储过程脚本及完整 SQL 脚本集</li>
+      </ul>
+      <div class="meta"><span>打开：ais_jx.pbw</span><a href="#files">查看文件 →</a></div>
+    </div>
+    <div class="card">
+      <div class="num">PROJECT 03</div>
+      <h3>UiPath 财务自动化机器人</h3>
+      <p>围绕费用报销、票据识别、应收应付、薪酬核算与 Excel 台账场景开发的 10 个自动化流程。</p>
+      <ul>
+        <li><b>能力</b>：OCR 图像识别、PDF 信息抽取、邮件与附件处理、规则校验</li>
+        <li><b>技术</b>：UiPath Studio（project.json + Main.xaml 完整工程）</li>
+        <li><b>交付</b>：10 个可直接导入运行的 RPA 工程</li>
+      </ul>
+      <div class="meta"><span>打开：任一工程 project.json</span><a href="#robots">查看清单 →</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="robots" style="padding-top:12px"><div class="wrap">
+  <div class="sec-head"><h2>UiPath 财务自动化机器人清单</h2><span class="hint">点击工程名可下载对应 project.json</span></div>
+  <div class="panel">
+    <div class="toolbar"><input class="search" id="qrobot" placeholder="搜索机器人名称或应用场景…"><span class="count" id="rcount"></span></div>
+    <table><thead><tr><th>序号</th><th>机器人工程</th><th>应用场景</th><th>工程文件</th></tr></thead><tbody id="rtbody"></tbody></table>
+    <div class="empty" id="rempty" hidden>没有匹配的机器人</div>
+  </div>
+</div></section>
+
+<section id="files" style="padding-top:12px"><div class="wrap">
+  <div class="sec-head"><h2>完整文件目录</h2><span class="hint">点击文件名即可下载原始文件</span></div>
+  <div class="toolbar" style="margin-bottom:16px;background:#fff;border:1px solid var(--line);border-radius:10px">
+    <input class="search" id="qfile" placeholder="搜索文件名或路径…"><span class="count" id="fcount"></span>
+  </div>
+  <div id="flist"></div>
+  <div class="note">说明：所有文件均为可运行的原始工程与脚本，未做删改；建议先下载 <a href="作品集说明.docx" style="color:var(--blue);font-weight:600">作品集说明.docx</a> 了解各板块打开方式。</div>
+</div></section>
+
+<footer><div class="wrap">何兴 · 财务数字化作品集 &nbsp;|&nbsp; PowerBuilder + SQL &nbsp;·&nbsp; UiPath RPA &nbsp;·&nbsp; <b>会计信息化</b></div></footer>
+<script>
+const DATA = {"files": [{"p": "01_财务数据分析与处理系统/SQL脚本/01_建表语句.sql", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/SQL%E8%84%9A%E6%9C%AC/01_%E5%BB%BA%E8%A1%A8%E8%AF%AD%E5%8F%A5.sql", "n": "01_建表语句.sql", "s": 10571, "h": "10.3 KB"}, {"p": "01_财务数据分析与处理系统/SQL脚本/02_初始化账务数据.sql", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/SQL%E8%84%9A%E6%9C%AC/02_%E5%88%9D%E5%A7%8B%E5%8C%96%E8%B4%A6%E5%8A%A1%E6%95%B0%E6%8D%AE.sql", "n": "02_初始化账务数据.sql", "s": 373606, "h": "364.8 KB"}, {"p": "01_财务数据分析与处理系统/数据库/finance_analysis.db", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/%E6%95%B0%E6%8D%AE%E5%BA%93/finance_analysis.db", "n": "finance_analysis.db", "s": 2172928, "h": "2.07 MB"}, {"p": "01_财务数据分析与处理系统/系统设计与开发文档.docx", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3.docx", "n": "系统设计与开发文档.docx", "s": 125676, "h": "122.7 KB"}, {"p": "01_财务数据分析与处理系统/项目源码/finance_analysis.pbl", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81/finance_analysis.pbl", "n": "finance_analysis.pbl", "s": 11699712, "h": "11.16 MB"}, {"p": "01_财务数据分析与处理系统/项目源码/finance_analysis.pbt", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81/finance_analysis.pbt", "n": "finance_analysis.pbt", "s": 145, "h": "145 B"}, {"p": "01_财务数据分析与处理系统/项目源码/finance_analysis.pbw", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81/finance_analysis.pbw", "n": "finance_analysis.pbw", "s": 180, "h": "180 B"}, {"p": "01_财务数据分析与处理系统/项目源码/finance_jxc.pbl", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81/finance_jxc.pbl", "n": "finance_jxc.pbl", "s": 1189888, "h": "1.13 MB"}, {"p": "01_财务数据分析与处理系统/项目源码/picture/1001.jpg", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81/picture/1001.jpg", "n": "1001.jpg", "s": 8910, "h": "8.7 KB"}, {"p": "01_财务数据分析与处理系统/项目源码/picture/1002.jpg", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81/picture/1002.jpg", "n": "1002.jpg", "s": 11047, "h": "10.8 KB"}, {"p": "01_财务数据分析与处理系统/项目源码/picture/2001.jpg", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81/picture/2001.jpg", "n": "2001.jpg", "s": 7639, "h": "7.5 KB"}, {"p": "01_财务数据分析与处理系统/项目源码/picture/2002.jpg", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81/picture/2002.jpg", "n": "2002.jpg", "s": 10761, "h": "10.5 KB"}, {"p": "01_财务数据分析与处理系统/项目源码/picture/3001.jpg", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81/picture/3001.jpg", "n": "3001.jpg", "s": 16112, "h": "15.7 KB"}, {"p": "01_财务数据分析与处理系统/项目源码/picture/3002.jpg", "u": "01_%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE%E5%88%86%E6%9E%90%E4%B8%8E%E5%A4%84%E7%90%86%E7%B3%BB%E7%BB%9F/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81/picture/3002.jpg", "n": "3002.jpg", "s": 10889, "h": "10.6 KB"}, {"p": "02_业财融合进销存系统/SQL脚本/01_建表语句.sql", "u": "02_%E4%B8%9A%E8%B4%A2%E8%9E%8D%E5%90%88%E8%BF%9B%E9%94%80%E5%AD%98%E7%B3%BB%E7%BB%9F/SQL%E8%84%9A%E6%9C%AC/01_%E5%BB%BA%E8%A1%A8%E8%AF%AD%E5%8F%A5.sql", "n": "01_建表语句.sql", "s": 33108, "h": "32.3 KB"}, {"p": "02_业财融合进销存系统/SQL脚本/02_存储过程.sql", "u": "02_%E4%B8%9A%E8%B4%A2%E8%9E%8D%E5%90%88%E8%BF%9B%E9%94%80%E5%AD%98%E7%B3%BB%E7%BB%9F/SQL%E8%84%9A%E6%9C%AC/02_%E5%AD%98%E5%82%A8%E8%BF%87%E7%A8%8B.sql", "n": "02_存储过程.sql", "s": 1872062, "h": "1.79 MB"}, {"p": "02_业财融合进销存系统/SQL脚本/03_初始化数据.sql", "u": "02_%E4%B8%9A%E8%B4%A2%E8%9E%8D%E5%90%88%E8%BF%9B%E9%94%80%E5%AD%98%E7%B3%BB%E7%BB%9F/SQL%E8%84%9A%E6%9C%AC/03_%E5%88%9D%E5%A7%8B%E5%8C%96%E6%95%B0%E6%8D%AE.sql", "n": "03_初始化数据.sql", "s": 374994, "h": "366.2 KB"}, {"p": "02_业财融合进销存系统/SQL脚本/04_视图.sql", "u": "02_%E4%B8%9A%E8%B4%A2%E8%9E%8D%E5%90%88%E8%BF%9B%E9%94%80%E5%AD%98%E7%B3%BB%E7%BB%9F/SQL%E8%84%9A%E6%9C%AC/04_%E8%A7%86%E5%9B%BE.sql", "n": "04_视图.sql", "s": 9634, "h": "9.4 KB"}, {"p": "02_业财融合进销存系统/项目源码/ais_jx.pbt", "u": "02_%E4%B8%9A%E8%B4%A2%E8%9E%8D%E5%90%88%E8%BF%9B%E9%94%80%E5%AD%98%E7%B3%BB%E7%BB%9F/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81/ais_jx.pbt", "n": "ais_jx.pbt", "s": 142, "h": "142 B"}, {"p": "02_业财融合进销存系统/项目源码/ais_jx.pbw", "u": "02_%E4%B8%9A%E8%B4%A2%E8%9E%8D%E5%90%88%E8%BF%9B%E9%94%80%E5%AD%98%E7%B3%BB%E7%BB%9F/%E9%A1%B9%E7%9B%AE%E6%BA%90%E7%A0%81/ais_jx.pbw", "n": "ais_jx.pbw", "s": 158, "h": "158 B"}, {"p": "03_UiPath财务自动化机器人/01_图像识别费用填报机器人/Main.xaml", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/01_%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E8%B4%B9%E7%94%A8%E5%A1%AB%E6%8A%A5%E6%9C%BA%E5%99%A8%E4%BA%BA/Main.xaml", "n": "Main.xaml", "s": 203201, "h": "198.4 KB"}, {"p": "03_UiPath财务自动化机器人/01_图像识别费用填报机器人/entry-points.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/01_%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E8%B4%B9%E7%94%A8%E5%A1%AB%E6%8A%A5%E6%9C%BA%E5%99%A8%E4%BA%BA/entry-points.json", "n": "entry-points.json", "s": 227, "h": "227 B"}, {"p": "03_UiPath财务自动化机器人/01_图像识别费用填报机器人/project.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/01_%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E8%B4%B9%E7%94%A8%E5%A1%AB%E6%8A%A5%E6%9C%BA%E5%99%A8%E4%BA%BA/project.json", "n": "project.json", "s": 1571, "h": "1.5 KB"}, {"p": "03_UiPath财务自动化机器人/01_图像识别费用填报机器人/project.uiproj", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/01_%E5%9B%BE%E5%83%8F%E8%AF%86%E5%88%AB%E8%B4%B9%E7%94%A8%E5%A1%AB%E6%8A%A5%E6%9C%BA%E5%99%A8%E4%BA%BA/project.uiproj", "n": "project.uiproj", "s": 159, "h": "159 B"}, {"p": "03_UiPath财务自动化机器人/02_键盘导航费用填报机器人/Main.xaml", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/02_%E9%94%AE%E7%9B%98%E5%AF%BC%E8%88%AA%E8%B4%B9%E7%94%A8%E5%A1%AB%E6%8A%A5%E6%9C%BA%E5%99%A8%E4%BA%BA/Main.xaml", "n": "Main.xaml", "s": 196087, "h": "191.5 KB"}, {"p": "03_UiPath财务自动化机器人/02_键盘导航费用填报机器人/entry-points.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/02_%E9%94%AE%E7%9B%98%E5%AF%BC%E8%88%AA%E8%B4%B9%E7%94%A8%E5%A1%AB%E6%8A%A5%E6%9C%BA%E5%99%A8%E4%BA%BA/entry-points.json", "n": "entry-points.json", "s": 227, "h": "227 B"}, {"p": "03_UiPath财务自动化机器人/02_键盘导航费用填报机器人/project.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/02_%E9%94%AE%E7%9B%98%E5%AF%BC%E8%88%AA%E8%B4%B9%E7%94%A8%E5%A1%AB%E6%8A%A5%E6%9C%BA%E5%99%A8%E4%BA%BA/project.json", "n": "project.json", "s": 1569, "h": "1.5 KB"}, {"p": "03_UiPath财务自动化机器人/02_键盘导航费用填报机器人/project.uiproj", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/02_%E9%94%AE%E7%9B%98%E5%AF%BC%E8%88%AA%E8%B4%B9%E7%94%A8%E5%A1%AB%E6%8A%A5%E6%9C%BA%E5%99%A8%E4%BA%BA/project.uiproj", "n": "project.uiproj", "s": 150, "h": "150 B"}, {"p": "03_UiPath财务自动化机器人/03_PDF精准信息抓取机器人/Main.xaml", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/03_PDF%E7%B2%BE%E5%87%86%E4%BF%A1%E6%81%AF%E6%8A%93%E5%8F%96%E6%9C%BA%E5%99%A8%E4%BA%BA/Main.xaml", "n": "Main.xaml", "s": 52011, "h": "50.8 KB"}, {"p": "03_UiPath财务自动化机器人/03_PDF精准信息抓取机器人/entry-points.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/03_PDF%E7%B2%BE%E5%87%86%E4%BF%A1%E6%81%AF%E6%8A%93%E5%8F%96%E6%9C%BA%E5%99%A8%E4%BA%BA/entry-points.json", "n": "entry-points.json", "s": 227, "h": "227 B"}, {"p": "03_UiPath财务自动化机器人/03_PDF精准信息抓取机器人/project.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/03_PDF%E7%B2%BE%E5%87%86%E4%BF%A1%E6%81%AF%E6%8A%93%E5%8F%96%E6%9C%BA%E5%99%A8%E4%BA%BA/project.json", "n": "project.json", "s": 1746, "h": "1.7 KB"}, {"p": "03_UiPath财务自动化机器人/03_PDF精准信息抓取机器人/project.uiproj", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/03_PDF%E7%B2%BE%E5%87%86%E4%BF%A1%E6%81%AF%E6%8A%93%E5%8F%96%E6%9C%BA%E5%99%A8%E4%BA%BA/project.uiproj", "n": "project.uiproj", "s": 117, "h": "117 B"}, {"p": "03_UiPath财务自动化机器人/04_智能应收账款分析机器人/Main.xaml", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/04_%E6%99%BA%E8%83%BD%E5%BA%94%E6%94%B6%E8%B4%A6%E6%AC%BE%E5%88%86%E6%9E%90%E6%9C%BA%E5%99%A8%E4%BA%BA/Main.xaml", "n": "Main.xaml", "s": 24771, "h": "24.2 KB"}, {"p": "03_UiPath财务自动化机器人/04_智能应收账款分析机器人/project.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/04_%E6%99%BA%E8%83%BD%E5%BA%94%E6%94%B6%E8%B4%A6%E6%AC%BE%E5%88%86%E6%9E%90%E6%9C%BA%E5%99%A8%E4%BA%BA/project.json", "n": "project.json", "s": 1600, "h": "1.6 KB"}, {"p": "03_UiPath财务自动化机器人/05_管理费用筛选分析机器人/Main.xaml", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/05_%E7%AE%A1%E7%90%86%E8%B4%B9%E7%94%A8%E7%AD%9B%E9%80%89%E5%88%86%E6%9E%90%E6%9C%BA%E5%99%A8%E4%BA%BA/Main.xaml", "n": "Main.xaml", "s": 13006, "h": "12.7 KB"}, {"p": "03_UiPath财务自动化机器人/05_管理费用筛选分析机器人/project.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/05_%E7%AE%A1%E7%90%86%E8%B4%B9%E7%94%A8%E7%AD%9B%E9%80%89%E5%88%86%E6%9E%90%E6%9C%BA%E5%99%A8%E4%BA%BA/project.json", "n": "project.json", "s": 1594, "h": "1.6 KB"}, {"p": "03_UiPath财务自动化机器人/06_智能应收账款催收机器人/Main.xaml", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/06_%E6%99%BA%E8%83%BD%E5%BA%94%E6%94%B6%E8%B4%A6%E6%AC%BE%E5%82%AC%E6%94%B6%E6%9C%BA%E5%99%A8%E4%BA%BA/Main.xaml", "n": "Main.xaml", "s": 23717, "h": "23.2 KB"}, {"p": "03_UiPath财务自动化机器人/06_智能应收账款催收机器人/project.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/06_%E6%99%BA%E8%83%BD%E5%BA%94%E6%94%B6%E8%B4%A6%E6%AC%BE%E5%82%AC%E6%94%B6%E6%9C%BA%E5%99%A8%E4%BA%BA/project.json", "n": "project.json", "s": 1688, "h": "1.6 KB"}, {"p": "03_UiPath财务自动化机器人/07_自动化收款确认提醒机器人/Main.xaml", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/07_%E8%87%AA%E5%8A%A8%E5%8C%96%E6%94%B6%E6%AC%BE%E7%A1%AE%E8%AE%A4%E6%8F%90%E9%86%92%E6%9C%BA%E5%99%A8%E4%BA%BA/Main.xaml", "n": "Main.xaml", "s": 14916, "h": "14.6 KB"}, {"p": "03_UiPath财务自动化机器人/07_自动化收款确认提醒机器人/entry-points.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/07_%E8%87%AA%E5%8A%A8%E5%8C%96%E6%94%B6%E6%AC%BE%E7%A1%AE%E8%AE%A4%E6%8F%90%E9%86%92%E6%9C%BA%E5%99%A8%E4%BA%BA/entry-points.json", "n": "entry-points.json", "s": 227, "h": "227 B"}, {"p": "03_UiPath财务自动化机器人/07_自动化收款确认提醒机器人/project.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/07_%E8%87%AA%E5%8A%A8%E5%8C%96%E6%94%B6%E6%AC%BE%E7%A1%AE%E8%AE%A4%E6%8F%90%E9%86%92%E6%9C%BA%E5%99%A8%E4%BA%BA/project.json", "n": "project.json", "s": 1553, "h": "1.5 KB"}, {"p": "03_UiPath财务自动化机器人/07_自动化收款确认提醒机器人/project.uiproj", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/07_%E8%87%AA%E5%8A%A8%E5%8C%96%E6%94%B6%E6%AC%BE%E7%A1%AE%E8%AE%A4%E6%8F%90%E9%86%92%E6%9C%BA%E5%99%A8%E4%BA%BA/project.uiproj", "n": "project.uiproj", "s": 161, "h": "161 B"}, {"p": "03_UiPath财务自动化机器人/08_财务附件自动下载管家机器人/Main.xaml", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/08_%E8%B4%A2%E5%8A%A1%E9%99%84%E4%BB%B6%E8%87%AA%E5%8A%A8%E4%B8%8B%E8%BD%BD%E7%AE%A1%E5%AE%B6%E6%9C%BA%E5%99%A8%E4%BA%BA/Main.xaml", "n": "Main.xaml", "s": 19512, "h": "19.1 KB"}, {"p": "03_UiPath财务自动化机器人/08_财务附件自动下载管家机器人/entry-points.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/08_%E8%B4%A2%E5%8A%A1%E9%99%84%E4%BB%B6%E8%87%AA%E5%8A%A8%E4%B8%8B%E8%BD%BD%E7%AE%A1%E5%AE%B6%E6%9C%BA%E5%99%A8%E4%BA%BA/entry-points.json", "n": "entry-points.json", "s": 227, "h": "227 B"}, {"p": "03_UiPath财务自动化机器人/08_财务附件自动下载管家机器人/project.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/08_%E8%B4%A2%E5%8A%A1%E9%99%84%E4%BB%B6%E8%87%AA%E5%8A%A8%E4%B8%8B%E8%BD%BD%E7%AE%A1%E5%AE%B6%E6%9C%BA%E5%99%A8%E4%BA%BA/project.json", "n": "project.json", "s": 1550, "h": "1.5 KB"}, {"p": "03_UiPath财务自动化机器人/08_财务附件自动下载管家机器人/project.uiproj", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/08_%E8%B4%A2%E5%8A%A1%E9%99%84%E4%BB%B6%E8%87%AA%E5%8A%A8%E4%B8%8B%E8%BD%BD%E7%AE%A1%E5%AE%B6%E6%9C%BA%E5%99%A8%E4%BA%BA/project.uiproj", "n": "project.uiproj", "s": 164, "h": "164 B"}, {"p": "03_UiPath财务自动化机器人/09_工资表编制机器人/Main.xaml", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/09_%E5%B7%A5%E8%B5%84%E8%A1%A8%E7%BC%96%E5%88%B6%E6%9C%BA%E5%99%A8%E4%BA%BA/Main.xaml", "n": "Main.xaml", "s": 62563, "h": "61.1 KB"}, {"p": "03_UiPath财务自动化机器人/09_工资表编制机器人/project.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/09_%E5%B7%A5%E8%B5%84%E8%A1%A8%E7%BC%96%E5%88%B6%E6%9C%BA%E5%99%A8%E4%BA%BA/project.json", "n": "project.json", "s": 1632, "h": "1.6 KB"}, {"p": "03_UiPath财务自动化机器人/10_Excel多条件智能筛选机器人/Main.xaml", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/10_Excel%E5%A4%9A%E6%9D%A1%E4%BB%B6%E6%99%BA%E8%83%BD%E7%AD%9B%E9%80%89%E6%9C%BA%E5%99%A8%E4%BA%BA/Main.xaml", "n": "Main.xaml", "s": 19600, "h": "19.1 KB"}, {"p": "03_UiPath财务自动化机器人/10_Excel多条件智能筛选机器人/project.json", "u": "03_UiPath%E8%B4%A2%E5%8A%A1%E8%87%AA%E5%8A%A8%E5%8C%96%E6%9C%BA%E5%99%A8%E4%BA%BA/10_Excel%E5%A4%9A%E6%9D%A1%E4%BB%B6%E6%99%BA%E8%83%BD%E7%AD%9B%E9%80%89%E6%9C%BA%E5%99%A8%E4%BA%BA/project.json", "n": "project.json", "s": 1594, "h": "1.6 KB"}, {"p": "作品集说明.docx", "u": "%E4%BD%9C%E5%93%81%E9%9B%86%E8%AF%B4%E6%98%8E.docx", "n": "作品集说明.docx", "s": 47680, "h": "46.6 KB"}], "robots": [["01", "图像识别费用填报机器人", "OCR 识别票据并自动填报费用单"], ["02", "键盘导航费用填报机器人", "键盘导航完成费用报销填报"], ["03", "PDF精准信息抓取机器人", "发票与财报 PDF 结构化提取"], ["04", "智能应收账款分析机器人", "应收账款明细分析汇总"], ["05", "管理费用筛选分析机器人", "费用明细筛选与分析"], ["06", "智能应收账款催收机器人", "逾期规则筛选与催收通知"], ["07", "自动化收款确认提醒机器人", "收款流水匹配与确认提醒"], ["08", "财务附件自动下载管家机器人", "财务附件批量下载归档"], ["09", "工资表编制机器人", "薪酬数据汇总与工资表生成"], ["10", "Excel多条件智能筛选机器人", "多条件台账筛选输出"]]};
+const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const files = DATA.files, robots = DATA.robots;
+const robotFiles = {};
+files.forEach(f => {
+  const m = f.p.match(/^03_UiPath财务自动化机器人\/(\d\d_[^/]+)\/(.+)$/);
+  if (m) (robotFiles[m[1]] = robotFiles[m[1]] || []).push({name:m[2], url:f.u});
+});
+
+function renderRobots(){
+  const q = document.getElementById('qrobot').value.trim().toLowerCase();
+  const rows = robots.filter(r => (r[1]+r[2]).toLowerCase().includes(q));
+  document.getElementById('rcount').textContent = rows.length + ' / ' + robots.length + ' 个工程';
+  document.getElementById('rempty').hidden = rows.length > 0;
+  document.getElementById('rtbody').innerHTML = rows.map(r => {
+    const dir = r[0] + '_' + r[1];
+    const fs = robotFiles[dir] || [];
+    return `<tr><td class="idx">${r[0]}</td><td class="rname">${esc(r[1])}<span class="tagdir">${esc(dir)}</span></td><td>${esc(r[2])}</td><td><div class="files-inline">${fs.map(f=>`<a href="${f.url}" download>${esc(f.name)}</a>`).join('')}</div></td></tr>`;
+  }).join('');
+}
+
+function renderFiles(){
+  const q = document.getElementById('qfile').value.trim().toLowerCase();
+  const hit = files.filter(f => f.p.toLowerCase().includes(q));
+  document.getElementById('fcount').textContent = hit.length + ' / ' + files.length + ' 个文件';
+  const groups = {};
+  hit.forEach(f => {
+    const g = f.p.includes('/') ? f.p.split('/')[0] : '说明文档';
+    (groups[g] = groups[g] || []).push(f);
+  });
+  const box = document.getElementById('flist');
+  const keys = Object.keys(groups);
+  box.innerHTML = keys.length ? keys.map(g => {
+    const arr = groups[g];
+    const bytes = arr.reduce((a,b)=>a+b.s,0);
+    const sz = bytes < 1048576 ? (bytes/1024).toFixed(1)+' KB' : (bytes/1048576).toFixed(2)+' MB';
+    return `<details class="folder" ${q || keys.length<=3 ? 'open' : ''}><summary>${esc(g)}<span class="fmeta">${arr.length} 个文件 · ${sz}</span></summary>${arr.map(f=>{
+      const parts = f.p.split('/');
+      const prefix = parts.length > 1 ? `<em>${esc(parts[0])}/</em> ` : '';
+      const short = parts.length > 1 ? parts.slice(1).join(' / ') : parts[0];
+      return `<div class="file-row"><div class="path">${prefix}${esc(short)}</div><div class="right"><span class="size">${f.h}</span><a class="dl" href="${f.u}" download>下载</a></div></div>`;
+    }).join('')}</details>`;
+  }).join('') : '<div class="empty">没有匹配的文件</div>';
+}
+document.getElementById('qrobot').addEventListener('input', renderRobots);
+document.getElementById('qfile').addEventListener('input', renderFiles);
+renderRobots(); renderFiles();
+</script>
+</body></html>
