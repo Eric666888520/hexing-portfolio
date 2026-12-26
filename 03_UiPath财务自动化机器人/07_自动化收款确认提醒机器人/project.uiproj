@@ -1,0 +1,6 @@
+{
+  "Name": "专题机器人7自动化收款确认提醒机器人",
+  "ProjectType": "Process",
+  "Description": "空白流程",
+  "MainFile": "Main.xaml"
+}
